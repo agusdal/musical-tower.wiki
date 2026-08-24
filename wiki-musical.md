@@ -31,7 +31,7 @@ Mecánica de Parry: Accionar la defensa en el frame exacto antes de recibir dañ
  Bucle de Juego y Progresión (Rogue-lite)
 
 Progreso Temporal: Durante el ascenso por los pisos de la torre se obtienen objetos pasivos, activos y monedas para la tienda. Al morir o finalizar la partida, estos consumibles e ítems se pierden por completo (estilo "The Binding of Isaac" o "Dead Cells").
-* **Mejoras Permanentes (Árbol de Habilidades): Los puntos ganados permiten desbloquear ventajas pasivas sutiles entre partida y partida (+10% de daño con vida baja, etc.), ayudando a mitigar la curva de dificultad alta sin romper el balance del juego.
+Mejoras Permanentes (Árbol de Habilidades): Los puntos ganados permiten desbloquear ventajas pasivas sutiles entre partida y partida (+10% de daño con vida baja, etc.), ayudando a mitigar la curva de dificultad alta sin romper el balance del juego.
 
 ---
 
