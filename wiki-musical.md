@@ -1,6 +1,6 @@
  Musical Note - Wiki Oficial
 
-Bienvenido a la Wiki de "Musical Note", un videojuego híbrido de plataformas 2D que combina la exploración de un "Metroidvania" con la Rejugabilidad y progresión por pisos de un "Rogue-lite". 
+Bienvenido a la Wiki de "Musical Note", un videojuego híbrido de plataformas 2D que combina la exploración de un "Metroidvania" con la Rejugabilidad y progresión por pisos de un "Rogue-like". 
 
 Proyecto desarrollado por Agustín D’albenzio y Juan Segundo Rossi para la "Escuela Técnica N° 35 D.E. 18 Ing. Eduardo Latzina".
 
