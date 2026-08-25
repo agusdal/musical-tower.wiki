@@ -14,7 +14,7 @@ Al final de cada sección espera un enfrentamiento contra un "jefe principal ins
 Género: Rogue-like / Metroidvania Action-Platformer 2D
 Lenguaje: Java 17[cite: 1]
 Motor / Framework: LibGDX
-Lanzador principal:* LWJGL3 (Desktop Launcher)
+Lanzador principal: LWJGL3 (Desktop Launcher)
 Diseño de Mapas: Tiled Map Editor (`.tmx`)
 
 
@@ -23,9 +23,13 @@ Diseño de Mapas: Tiled Map Editor (`.tmx`)
 El combate está fuertemente enfocado en el combate cuerpo a cuerpo ágil, la movilidad aérea y el tiempo de reacción:
 
 Arma Principal (Bufanda-Látigo): Ataque cuerpo a cuerpo de alcance medio/corto.
+
 Física de Knockback & Pogo: Impactar a un enemigo o jefe genera una fuerza de empuje inversa. Atacar hacia abajo permite rebotar sobre enemigos o estructuras en el aire ("pogo").
+
 Mecánica de Parry: Accionar la defensa en el frame exacto antes de recibir daño anula el golpe, vulnera al enemigo y ejecuta una respuesta sonora/visual.
+
  Doble Salto: Ejecutado creando una plataforma temporal con la bufanda en el aire (se recarga al tocar suelo o hacer un pogo).
+
  Dash: Desplazamiento horizontal rápido que congela temporalmente la gravedad y otorga cuadros de invulnerabilidad.
 
  Bucle de Juego y Progresión (Rogue-lite)
@@ -39,7 +43,7 @@ Mejoras Permanentes (Árbol de Habilidades): Los puntos ganados permiten desbloq
 
  Acción  Tecla (Teclado) 
 
- Moverse Izquierda / Derecha** | 'A' / 'D' 
+ Moverse Izquierda / Derecha | 'A' / 'D' 
  Salto (Corto / Largo) | 'Espacio' (según tiempo de pulsación)
  Ataque (Bufanda)| 'J' 
  Parry / Acción | 'K' / 'Z' 
